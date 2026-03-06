@@ -7,12 +7,12 @@ Este programa recebe uma expressão lógica digitada pelo usuário e realiza
 três tarefas automaticamente:
 
 1. Identifica as proposições atômicas (p, q, r...) e os conectivos
-   lógicos presentes na expressão (¬, ∧, ∨, →, ↔)
+   lógicos presentes na expressão (¬, ∧, ∨, →, ↔).
 2. Valida se a expressão está escrita corretamente, rejeitando entradas
-   inválidas ou mal formadas com mensagens de erro claras
+   inválidas ou mal formadas com mensagens de erro claras.
 3. Gera a Tabela-Verdade completa com 2ⁿ linhas — onde n é o número
    de proposições — e classifica a expressão como Tautologia,
-   Contradição ou Contingência
+   Contradição ou Contingência.
 
 ---
 
